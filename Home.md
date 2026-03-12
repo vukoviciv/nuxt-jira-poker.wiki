@@ -1,9 +1,9 @@
 # Product requirements
 
 
-Team Lead - [Toma Zelic](mailto:toma.zelic@gostudion.com)
-Developer - [Ivana Simic](mailto:ivana.simic@gostudion.com)
-QA/AE - [Nikola Zitko](mailto:nikola.zitko@gostudion.com)
+Team Lead - [Toma Zelic](mailto:toma.zelic@gostudion.com) <br/>
+Developer - [Ivana Simic](mailto:ivana.simic@gostudion.com) <br/>
+QA/AE - [Nikola Zitko](mailto:nikola.zitko@gostudion.com)<br/>
 
 ## Introduction
 ### Purpose
