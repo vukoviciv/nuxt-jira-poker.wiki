@@ -34,7 +34,7 @@ TBD
 
 # Design
 
-The app is build as modular monolith. Modules communicate through shared internal event bus
+The app is built as modular monolith. Modules communicate through shared internal event bus
 
 ### **Modules**
 
